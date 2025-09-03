@@ -1,0 +1,1515 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>Wedding Invitation</title>
+         <link rel="stylesheet" href="/css/style.css">
+         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+         <style>
+             body{
+                background-color: lightblue;
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            header{
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                align-items: center;
+                padding: 15px 30px;
+                border-bottom: 1px solid #ddd;
+            }
+            header.logo{
+                display: flex;
+                align-items: center;
+                font-size: 1.4rem;
+                color: #b33c86;
+                gap: 20px;
+            }
+            header.logo img{
+                height: 40px;
+                width: auto;
+            }
+            .search-box{
+                display: flex;
+                align-items: center;
+                border: 1px solid #ddd;
+                border-radius: 25px;
+                padding: 5px 10px;
+
+            }
+            .search-box input {
+                border: none;
+                outline: none;
+                padding: 8px;
+                font-size: 0.9rem;
+             }  
+             .search-box button{
+                background: #b33c86;
+                color: #fff;
+                border: none;
+                padding: 8px 15px;
+                border-radius: 20px;
+                cursor: pointer;
+                transition: 0.3s;
+
+             }
+             .search-box button:hover{
+                background: #8f2d8f;
+             }
+             /* Icons */
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icons div svg {
+  width: 22px;
+  height: 22px;
+  color: #444;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.icons div:hover svg {
+  color: #b33c86;
+}
+
+/* Navigation */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li {
+  position: relative;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  padding: 8px 12px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #b33c86;
+}
+.dropdown{
+  background-color: yellow;
+}
+
+/* Dropdown */
+nav ul li ul.dropdown {
+  display: none;
+  position: absolute;
+  background: #fff;
+  list-style: none;
+  padding: 10px 0;
+  top: 100%;
+  left: 0;
+  min-width: 200px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  z-index: 1000;
+}
+
+nav ul li:hover ul.dropdown {
+  display: block;
+}
+
+nav ul li ul.dropdown li a {
+  display: block;
+  padding: 10px 15px;
+  color: #444;
+}
+
+nav ul li ul.dropdown li a:hover {
+  background: #f5f5f5;
+  color: #b33c86;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  nav ul li ul.dropdown {
+    position: static;
+    border: none;
+    box-shadow: none;
+  }
+}
+.hero{
+  background-image: url("/image/download__9_-removebg-preview.png");
+  width: 100%;
+  height: 100%;
+  max-width: 1100px;
+padding: 40px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.card1{
+  background: white;
+  padding: 30px;
+  max-width: 600px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.card1 h1{
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #222;
+}
+.card1 p{
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+.btn{
+  background: #f6a800;
+  border: none;
+  color: #000;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.3s ease;
+}
+.btn:hover{
+  background: #e59400;
+}
+@media (max-width: 768px) {
+  .card1{
+    padding: 20px;
+    max-width: 100%;
+  }
+  .card1 h1 {
+    font-size: 1.5rem;
+
+
+  }
+  .card1 p {
+    font-size: 0.95rem;
+  }
+}
+@media (max-width: 480px) {
+  .card1 h1 {
+    font-size: 1.2rem;
+  }
+  .card1 p {
+    font-size: 0.9rem;
+  }
+  .btn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}
+.slider-container{
+  background: #3c2f3c;
+  color: #fff;
+  width: 95%;
+  max-width: 1100px;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+}
+ .arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 2rem;
+      background: rgba(255, 255, 255, 0.8);
+      color: #333;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 2;
+    }
+.arrow.left {
+      left: 10px;
+    }
+    .arrow.right{
+      right: 10px;
+    }
+    .slider{
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+    }
+    .slide{
+      min-width: 100%;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      gap: 20px;
+    }
+    .slide img{
+      max-width: 45%;
+      border-radius: 8px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .slide-text{
+      max-width: 45%;
+    }
+    .slide-text h2{
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+
+    }
+    .btn{
+      background: #f6a800;
+      border: none;
+      padding: 10px 20px;
+      color: #000;
+      font-size: 2rem;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+    .btn:hover{
+      background: #e59400;
+    }
+    /* Responsive */
+    @media (max-width: 768px) {
+      .slide {
+        flex-direction: column;
+      }
+      .slide img {
+        max-width: 90%;
+      }
+      .slide-text {
+        max-width: 100%;
+        text-align: center;
+      }
+    }
+   .slider-container{
+  background: #3c2f3c;
+  color: #fff;
+  width: 95%;
+  max-width: 1100px;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+}
+ .arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 2rem;
+      background: rgba(255, 255, 255, 0.8);
+      color: #333;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 2;
+    }
+.arrow.left {
+      left: 10px;
+    }
+    .arrow.right{
+      right: 10px;
+    }
+    .slider{
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+    }
+    .slide{
+      min-width: 100%;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      gap: 20px;
+    }
+    .slide img{
+      max-width: 45%;
+      border-radius: 8px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .slide-text{
+      max-width: 45%;
+    }
+    .slide-text h2{
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+
+    }
+    .btn{
+      background: #f6a800;
+      border: none;
+      padding: 10px 20px;
+      color: #000;
+      font-size: 2rem;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+    .btn:hover{
+      background: #e59400;
+    }
+    /* Responsive */
+    @media (max-width: 768px) {
+      .slide {
+        flex-direction: column;
+      }
+      .slide img {
+        max-width: 90%;
+      }
+      .slide-text {
+        max-width: 100%;
+        text-align: center;
+      }
+    }
+    .section {
+  text-align: center;
+  padding: 50px 20px;
+  background: #fafafa;
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.section p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  max-height: 250px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  color: #222;
+}
+/* 📱 Media Queries */
+
+/* Tablets (≤ 992px) */
+@media (max-width: 992px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section h2 {
+    font-size: 1.8rem;
+  }
+
+  .card img {
+    height: 200px;
+  }
+}
+
+/* Mobiles (≤ 600px) */
+@media (max-width: 600px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 30px 15px;
+  }
+
+  .section h2 {
+    font-size: 1.5rem;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  .card img {
+    height: 160px;
+  }
+
+  .card h3 {
+    font-size: 1rem;
+  }
+}
+/* Container */
+.container2 {
+  display: grid;
+  grid-template-rows: repeat(2, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+/* Cards */
+.card2 {
+  border-radius: 16px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card2:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card2 h3 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: inherit;
+}
+
+.card2 p {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  line-height: 1.5;
+  color: inherit;
+}
+
+.card2 img {
+  width: 100px;
+  margin: 15px auto;
+  display: block;
+}
+
+/* 📱 Responsive Media Queries */
+
+/* Tablets (≤ 900px) */
+@media (max-width: 900px) {
+  .container2 {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .card2 {
+    padding: 20px;
+  }
+
+  .card2 h3 {
+    font-size: 1.2rem;
+  }
+
+  .card2 p {
+    font-size: 0.95rem;
+  }
+}
+
+/* Small Mobiles (≤ 500px) */
+@media (max-width: 500px) {
+  .container2 {
+    margin: 20px auto;
+    padding: 10px;
+  }
+
+  .card2 {
+    padding: 15px;
+    border-radius: 12px;
+  }
+
+  .card2 img {
+    width: 80px;
+  }
+
+  .card2 h3 {
+    font-size: 1.1rem;
+  }
+
+  .card2 p {
+    font-size: 0.9rem;
+  }
+
+}
+/* Product Grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+/* Product Card */
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  background: #fafafa;
+  padding: 10px;
+}
+
+.product-info {
+  padding: 15px;
+  text-align: center;
+}
+
+.product-info h3 {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.product-info p {
+  font-size: 0.9
+}
+/* Summer Sale Ad */
+.summer-sale-ad {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Image + Overlay Title */
+.image-container {
+  position: relative;
+  height: 200px;
+  background: url('/image/summer-sale-banner.jpg') no-repeat center/cover;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.overlay-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+}
+
+.sale-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #ffcc00;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+}
+
+.sale-subtext {
+  color: #fff;
+  margin-left: 10px;
+  font-size: 2rem;
+}
+
+/* Discounts list */
+.discounts {
+  margin: 20px 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Stock clearance button */
+.stock-clearance button {
+  background: #e63946;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.stock-clearance button:hover {
+  background: #b71c1c;
+}
+
+/* Disclaimer */
+.disclaimer {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* 📱 Responsive Media Queries */
+
+/* Tablets (≤ 768px) */
+@media (max-width: 768px) {
+  .sale-title {
+    font-size: 2rem;
+  }
+  .sale-subtext {
+    font-size: 1.6rem;
+  }
+  .discounts {
+    font-size: 1rem;
+  }
+  .stock-clearance button {
+    font-size: 0.95rem;
+    padding: 10px 20px;
+  }
+}
+
+/* Mobile (≤ 480px) */
+@media (max-width: 480px) {
+  .image-container {
+    height: 150px;
+  }
+  .sale-title {
+    font-size: 1.6rem;
+  }
+  .sale-subtext {
+    font-size: 1.2rem;
+  }
+  .discounts {
+    font-size: 0.95rem;
+  }
+  .stock-clearance button {
+    font-size: 0.9rem;
+    padding: 8px 18px;
+  }
+  .disclaimer {
+    font-size: 0.8rem;
+  }
+}
+/* Container */
+.invitation-collections {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+/* Card */
+.invitation-collections .card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.invitation-collections .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.invitation-collections img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.invitation-collections h3 {
+  font-size: 1rem;
+  margin: 15px 0;
+  color: #222;
+  padding: 0 10px;
+}
+
+/* Button */
+.invitation-collections button {
+  background: #ffb703;
+  border: none;
+  padding: 10px 20px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: #000;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: background 0.3s ease;
+}
+
+.invitation-collections button:hover {
+  background: #f48c06;
+}
+
+/* 📱 Responsive Media Queries */
+@media (max-width: 992px) {
+  .invitation-collections {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .invitation-collections {
+    grid-template-columns: 1fr;
+  }
+
+  .invitation-collections img {
+    height: 200px;
+  }
+
+  .invitation-collections h3 {
+    font-size: 0.9rem;
+  }
+
+  .invitation-collections button {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+  }
+}
+/* Testimonials Section */
+.testimonials {
+  text-align: center;
+  padding: 60px 20px;
+  background: #f5f3ff; /* soft lavender */
+}
+
+.testimonials h2 {
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+  color: #222;
+  font-weight: bold;
+}
+
+/* Grid Layout */
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Card */
+.testimonial-card {
+  background: #fff;
+  padding: 25px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.testimonial-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.testimonial-card h3 {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.testimonial-card h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.testimonial-card p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.stars {
+  color: #ffb703; /* golden stars */
+  font-size: 1.1rem;
+}
+
+/* 📱 Responsive Media Queries */
+
+/* Tablets (≤ 900px) */
+@media (max-width: 900px) {
+  .testimonial-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobiles (≤ 600px) */
+@media (max-width: 600px) {
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonials h2 {
+    font-size: 1.5rem;
+  }
+
+  .testimonial-card {
+    padding: 20px 15px;
+  }
+}
+/* How It Works Section */
+.how-it-works {
+  background: #f5f3ff;  /* soft lavender */
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.how-it-works h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+/* Steps Grid */
+.steps {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;  /* wrap on small screens */
+}
+
+.step {
+  flex: 1 1 150px; /* responsive flexible box */
+  max-width: 180px;
+  text-align: center;
+}
+
+.step img {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.step img:hover {
+  transform: scale(1.1);
+}
+
+.step p {
+  font-size: 0.95rem;
+  color: #333;
+  font-weight: 500;
+}
+
+/* 📱 Responsive */
+@media (max-width: 900px) {
+  .steps {
+    gap: 25px;
+  }
+
+  .step img {
+    width: 70px;
+    height: 70px;
+  }
+}
+
+@media (max-width: 600px) {
+  .steps {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .step {
+    max-width: 250px;
+  }
+
+  .how-it-works h2 {
+    font-size: 1.5rem;
+  }
+}
+/* Footer */
+.footer {
+  background: #f8d898; /* Light Yellow */
+  padding: 50px 20px 20px;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-col {
+  flex: 1 1 220px;
+}
+
+.footer-logo {
+  width: 120px;
+  margin-bottom: 10px;
+}
+
+.footer-col h4 {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: #222;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #c47f00;
+}
+
+/* Contact Info */
+.footer-col p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+}
+
+.footer-col i {
+  margin-right: 8px;
+  color: #c47f00;
+}
+
+/* Social Icons */
+.social-icons {
+  margin-top: 15px;
+}
+
+.social-icons a {
+  font-size: 1.2rem;
+  margin-right: 12px;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #c47f00;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+  text-align: center;
+  padding: 15px 10px 0;
+  border-top: 1px solid #ddd;
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .footer-col {
+    flex: 1 1 100%;
+  }
+}
+
+
+
+
+
+         </style>
+         <body>
+            <header>
+      <div class="logo">
+        <img src="/image/download__23_-removebg-preview.png">
+        WedKnotCraft</div>
+        <div class="search-box">
+          <input type="search" placeholder="Search...">
+          <button>Search</button>
+        </div>
+        <div class="icons">
+          <div class="Account">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-person" viewBox="0 0 16 16">
+  <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0m4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4m-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10s-3.516.68-4.168 1.332c-.678.678-.83 1.418-.832 1.664z"/>
+</svg>
+          </div>
+          <div class="favorites">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+  <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+</svg>
+          </div>
+          <div class="cart">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart" viewBox="0 0 16 16">
+  <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+</svg>
+          </div>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#wedding-invitation">Wedding Invitations</a></li>
+            <li><a href="#special-occasions">Special Occasions</a>
+              <ul class="dropdown">
+                <li><a href="#birthday-invitations">Birthday Invitations</a></li>
+                <li><a href="#puperty-invitations">Puperty Invitations</a></li>
+                <li><a href="#luxury-invitations">Luxury Invitations</a></li>
+                <li><a href="#ear-boring-invitations">Ear Boring Invitations</a></li>
+                <li><a href="#engagement-invitations">Engagement Invitations</a></li>
+                <li><a href="#housewarming-invitations">Housewarming Invitations</a></li>
+                <li><a href="#anniversary-invitations">Anniversary Invitations</a></li>
+              </ul>
+            </li>
+            <li><a href="#contact">Theme cards</a>
+              <ul class="dropdown">
+                <li><a href="#beach-themecard">Beach theme card</a></li>
+                <li><a href="#bride-themecard">Bride theme card</a></li>
+                <li><a href="#box-themecard">Box theme card</a></li>
+                <li><a href="#singlesheet-themecard">Single sheet theme card</a></li>
+              </ul>
+            </li>
+            <li><a href="#scroll-invitations">Scroll Invitations</a>
+            <ul class="dropdown">
+              <li><a href="#smallsize-invitation-1">Small Size Invitation </a></li>
+              <li><a href="#box-invitation-2">Box Invitation </a></li>
+              <li><a href="#only-invitation-3">Only Invitation </a></li>
+              <li><a href="#high-invitation-4">High Invitation </a></li>
+              <li><a href="#end-invitation-5">End Invitation </a></li>
+            </ul></li>
+            <li><a href="#digital-invitations">Digital Invitations</a>
+              <ul class="dropdown">
+                <li><a href="#whatsapp-cards">WhatsApp Cards</a></li>
+                <li><a href="#save-the-date">Save the Date cards</a></li>
+
+              </ul>
+            </li>
+          </ul>
+        </nav>
+    </header>
+    <section id="home" class="hero">
+<!-- Home Section Content -->
+ <div class="card1">
+  <h1>Your Love story Begins here</h1>
+  <p>Create stunning wedding Invitations that capture the essence of your spical day.
+    Elegant desings, heartfelt words, and a touch of magic to make your invitations truly unforgettable.
+  </p>
+  <a herf="#" class="btn">get your style</a>
+ </div>
+    </section>
+    <div class="slider-container">
+        <div class="arrow left"></div>
+        <div class="slider" id="slider">
+          <!--slider1-->
+          <div class="slide">
+            <img src="/image/Premium Vector _ Indian wedding invitation card template design.jpg">
+            <div class="slide-text">
+              <h2>Laser cut invitation</h2>
+              <p>Elegant , morden , and customizeable wedding invitions desingned to impress</p>
+              <a href="#" class="btn">shop Now</a>
+            </div>
+          </div>
+          <!--slider2-->
+          <div class="slide">
+            <img src="/image/Premium Vector _ Indian wedding invitation card template design.jpg">
+            <div class="slide-text">
+              <h2>Laser cut invitation</h2>
+              <p>Elegant , morden , and customizeable wedding invitions desingned to impress</p>
+              <a href="#" class="btn">shop Now</a>
+            </div>
+          </div>
+          <!--slider3-->
+          <div class="slide">
+            <img src="/image/Premium Vector _ Indian wedding invitation card template design.jpg">
+            <div class="slide-text">
+              <h2>Laser cut invitation</h2>
+              <p>Elegant , morden , and customizeable wedding invitions desingned to impress</p>
+              <a href="#" class="btn">shop Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <section class="section">
+        <h2>Unique exclusive & Invitation cards</h2>
+        <p>Because Each wedding is unique, our invitation cards are designed to reflect your individual style and story.</p>
+        <div class="cards">
+          <!--card 1-->
+          <div class="card">
+            <img src="/image/Editable_Indian_Wedding_Invitations___Hindu_Wedding_Invite___Flower_Frame_Wedding_Card___Printable___Instant_Download___Corjl_IWIM_-_Etsy_UK-removebg-preview.png">
+            <h3>Hindu Wedding Cards</h3>
+          </div>
+          <!--cards2-->
+          <div class="card">
+            <img src="/image/Invitation_Luxury_PSD__High_Quality_Free_PSD_Templates_for_Download___Freepik-removebg-preview.png">
+            <h3>Aqua Love Birds Wedding Cards</h3>
+          </div>
+          <!--cards3-->
+          <div class="card">
+            <img src="/image/Floral_Indian_wedding_invitation_card_design_in_frabic-removebg-preview.png">
+            <h3>Watercolor Arabian Wedding Cards</h3>
+        </div>
+      </section>
+      
+      <section class="section">
+        <h2>Theme Based Invitation cards</h2>
+        <p>Theme Based Invitation cards</p>
+        <div class="cards">
+          <!--card 1-->
+          <div class="card">
+            <img src="/image/Beach_Wedding_Invitation_Set__Wedding_Invitation_Template_2_Set__Editable_Wedding_Invitation__Editable_on_Canva___Digital_Download__Seashell-removebg-preview.png">
+            <h3>Beach Wedding Cards</h3>
+          </div>
+          <!--cards2-->
+          <div class="card">
+            <img src="/image/Evite_Paperless_Wedding_Invitation_Aqua_Love_Birds-removebg-preview.png">
+            <h3>Aqua Love Birds Wedding Cards</h3>
+          </div>
+          <!--cards3-->
+          <div class="card">
+            <img src="/image/Watercolor_Arabian_Lattice_Arch_Muslim_Wedding_Invitation-removebg-preview.png">
+            <h3>Watercolor Arabian Wedding Cards</h3>
+        </div>
+      </section>
+      <div class="container">
+    
+    <!-- First Card -->
+    <div class="card">
+      <h3><strong>Join our love-letters list and enjoy</strong></h3>
+      <p><strong>20% off your first set of wedding invitations.</strong><br>
+      Simple, beautiful, and easy on your budget.</p>
+      <img src="/image/download__8_-removebg-preview.png" alt="Decorative Frame">
+      <p><strong>Get 20% Off Your First Order</strong></p>
+    </div>
+
+    <!-- Second Card -->
+    <div class="card" >
+      <p>💍 <strong>Early Bird Bonus</strong></p>
+      <p><strong>Planning ahead pays off!</strong> Book your order 60+ days in advance and get a free set of 20 extra invites for last-minute guests.</p>
+      <img src="/image/download__8_-removebg-preview.png" alt="Decorative Frame">
+    </div>
+
+  </div>
+   <section class="products-section">
+    <h2>Simple and Affordable Wedding Cards</h2>
+
+    <div class="product-grid">
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="/image/Elegant_Hindu_Wedding_Invitation_Hindu_Wedding_Invite_Simple_Gold_Indian_Wedding_Invitation_Reception_Card_Shaadi_Invitation_Wedding_Card-removebg-preview.png" alt="Red Invite Card">
+        <div class="product-info">
+          <h3>Red Invite Card with Bride And Groom Names</h3>
+          <p>Rs.10.25</p>
+          <div class="icons">
+            <span><i class="fa-regular fa-heart"></i></span>
+            <span><i class="fa-regular fa-square-plus"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="/image/download__23_-removebg-preview.png" alt="Simple Red and Yellow Card">
+        <div class="product-info">
+          <h3>Simple Red and Yellow Card Invite with Bride And Groom Names</h3>
+          <p>Rs.5.00</p>
+          <div class="icons">
+            <span><i class="fa-regular fa-heart"></i></span>
+            <span><i class="fa-regular fa-square-plus"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="/image/Evite_Paperless_Wedding_Invitation_Aqua_Love_Birds-removebg-preview.png" alt="Red Vertical Card">
+        <div class="product-info">
+          <h3>Red vertical Personal Invite with Bride And Groom Names</h3>
+          <p>Rs.7.00</p>
+          <div class="icons">
+            <span><i class="fa-regular fa-heart"></i></span>
+            <span><i class="fa-regular fa-square-plus"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <img src="/image/Editable_Indian_Wedding_Invitations___Hindu_Wedding_Invite___Flower_Frame_Wedding_Card___Printable___Instant_Download___Corjl_IWIM_-_Etsy_UK-removebg-preview.png" alt="White Card">
+        <div class="product-info">
+          <h3>Red vertical Personal Invite with Bride And Groom Names</h3>
+          <p>Rs.7.50</p>
+          <div class="icons">
+            <span><i class="fa-regular fa-heart"></i></span>
+            <span><i class="fa-regular fa-square-plus"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card">
+        <img src="/image/Beach_Wedding_Invitation_Set__Wedding_Invitation_Template_2_Set__Editable_Wedding_Invitation__Editable_on_Canva___Digital_Download__Seashell-removebg-preview.png" alt="Brown Vinayagar Card">
+        <div class="product-info">
+          <h3>Brown with Vinayagar Picture Invite with Bride And Groom Names</h3>
+          <p>Rs.7.00</p>
+          <div class="icons">
+            <span><i class="fa-regular fa-heart"></i></span>
+            <span><i class="fa-regular fa-square-plus"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product-card">
+        <img src="/image/Invitation_Luxury_PSD__High_Quality_Free_PSD_Templates_for_Download___Freepik-removebg-preview.png" alt="Maroon Rangoli Theme Card">
+        <div class="product-info">
+          <h3>Maroon card with Rangoli Theme Personal Invite with Bride And Groom Names</h3>
+          <p>Rs.9.00</p>
+          <div class="icons">
+            <span><i class="fa-regular fa-heart"></i></span>
+            <span><i class="fa-regular fa-square-plus"></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+<div class="summer-sale-ad">
+  <div class="image-container">
+    
+    <div class="overlay-text">
+      <h1 class="sale-title">Summer<span class="sale-subtext">Sale</span></h1>
+    </div>
+  </div>
+  <div class="discounts">
+    <p>100 cards - 10% off</p>
+    <p>200 cards - 15% off</p>
+    <p>300 cards - 20% off</p>
+    <p>400 cards - 25% off</p>
+    <p>500 cards - 30% off</p>
+  </div>
+  <div class="stock-clearance">
+    <button>stock-clearance -40%to 60% off</button>
+  </div>
+  <div class="disclaimer">
+    <p>This offer is not applicable on customized card ,E-card and Luxury Box. </p>
+  </div>
+</div>
+<section class="invitation-collections">
+  <div class="card">
+    <img src="/image/Digital_Indian_Hindu_Wedding_Customised_Save_the_Date_Invitation__Wedding_Invitation__Custom_Design_-_Etsy-removebg-preview.png" alt="Hindu Invitation">
+    <h3>Hindu Invitation Collections</h3>
+    <button>Buy Now</button>
+  </div>
+  <div class="card">
+    <img src="/image/OIP.webp" alt="Christian Invitation">
+    <h3>Christian Invitation Collections</h3>
+    <button>Buy Now</button>
+  </div>
+  <div class="card">
+    <img src="/image/1535303839A35A0922-Edit.jpg" alt="Muslim Invitation">
+    <h3>Muslim Invitation Collections</h3>
+    <button>Buy Now</button>
+  </div>
+  <div class="card">
+    <img src="/image/download.webp" alt="Interfaith Invitation">
+    <h3>Interfaith Invitation Collections</h3>
+    <button>Buy Now</button>
+  </div>
+</section>
+<section class="testimonials">
+  <h2>WHAT CLIENT SAY ABOUT US</h2>
+
+  <div class="testimonial-grid">
+    <!-- Testimonial 1 -->
+    <div class="testimonial-card">
+      <img src="/image/download.webp" alt="James">
+      <h3>James</h3>
+      <h4>Absolutely beautiful invites!</h4>
+      <p>We were blown away by the quality and elegance of our wedding invitations. 
+         The paper felt luxurious, and the printing was flawless. Everyone keeps asking where we got them from!</p>
+      <div class="stars">★★★★★</div>
+    </div>
+
+    <!-- Testimonial 2 -->
+    <div class="testimonial-card">
+      <img src="/image/download.webp" alt="Harshitha">
+      <h3>Harshitha</h3>
+      <h4>Customized to perfection</h4>
+      <p>We wanted something simple but unique, and they absolutely nailed it. 
+         Colors, fonts, wording — everything was exactly how we imagined. Fast turnaround too!</p>
+      <div class="stars">★★★★★</div>
+    </div>
+
+    <!-- Testimonial 3 -->
+    <div class="testimonial-card">
+      <img src="/image/1535303839A35A0922-Edit.jpg" alt="Santhosh">
+      <h3>Santhosh</h3>
+      <h4>Great quality at a great price.</h4>
+      <p>We were on a tight budget, but didn’t want to compromise on style. 
+         These invites were not only affordable but looked premium. Arrived quickly and packaged beautifully.</p>
+      <div class="stars">★★★★★</div>
+    </div>
+  </div>
+</section>
+<section class="how-it-works">
+  <h2>How It Works</h2>
+  <div class="steps">
+    <div class="step">
+      <img src="/image/OIP (1).webp" alt="Order Sample">
+      <p>Order Sample</p>
+    </div>
+    <div class="step">
+      <img src="/image/OIP (2).webp" alt="Get Sample Order">
+      <p>Get Sample Order In 5 days</p>
+    </div>
+    <div class="step">
+      <img src="/image/download (1).webp" alt="Approve Draft">
+      <p>Approve Digital Draft</p>
+    </div>
+    <div class="step">
+      <img src="/image/OIP (3).webp" alt="Place Bulk Order">
+      <p>Place Your Bulk Order</p>
+    </div>
+    <div class="step">
+      <img src="/image/download (1).webp" alt="Print & Delivery">
+      <p>Print & Delivery</p>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Logo & Tagline -->
+    <div class="footer-col">
+      <img src="/image/download__23_-removebg-preview.png" alt="Wed Knot Craft Logo" class="footer-logo">
+      <p><strong>Largest Wedding Cards Collections in Chennai</strong></p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Information -->
+    <div class="footer-col">
+      <h4>Information</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">How to order wedding invitation online?</a></li>
+      </ul>
+    </div>
+
+    <!-- Quick Access -->
+    <div class="footer-col">
+      <h4>Quick Access</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Wedding Cards</a></li>
+        <li><a href="#">Hindu Wedding Cards</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <p><i class="fas fa-phone-alt"></i> +91 9876543210</p>
+      <p><i class="fas fa-envelope"></i> wedtype@weddingcards.com</p>
+      <p>Operating hours: 10.00AM - 10.00PM</p>
+      <p><strong>Monday - Sunday</strong></p>
+    </div>
+  </div>
+
+  <!-- Bottom Copyright -->
+  <div class="footer-bottom">
+    <p>© Wed knot craft India Private Limited. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+         </body>
+    </head>
+</html>
